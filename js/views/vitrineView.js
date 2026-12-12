@@ -28,7 +28,7 @@ export function criarCardHtml(s) {
             <span class="badge bg-${corBadge} px-3 py-2 rounded-pill font-outfit">
               <i class="bi bi-tag-fill me-1"></i>${escapeHtml(s.categoria)}
             </span>
-            <span class="fw-bold text-primary font-outfit fs-5">
+            <span class="fw-bold text-success font-outfit fs-5">
               ${formatarMoeda(s.precoBase)}
             </span>
           </div>
@@ -44,11 +44,11 @@ export function criarCardHtml(s) {
           <hr class="my-3 text-muted opacity-25">
 
           <div class="d-flex justify-content-between align-items-center mt-auto">
-            <a href="https://wa.me/55${telNumeros}" target="_blank" class="btn btn-sm btn-outline-primary rounded-pill px-3 fw-bold">
+            <a href="https://wa.me/55${telNumeros}" target="_blank" class="btn btn-sm btn-outline-success rounded-pill px-3 fw-bold">
               <i class="bi bi-whatsapp me-1"></i>${formatarTelefone(s.telefone)}
             </a>
             <div class="d-flex gap-1">
-              <button class="btn btn-sm btn-outline-success btn-editar rounded-pill px-2" data-id="${s.id}" title="Editar serviço">
+              <button class="btn btn-sm btn-outline-primary btn-editar rounded-pill px-2" data-id="${s.id}" title="Editar serviço">
                 <i class="bi bi-pencil-square"></i>
               </button>
               <button class="btn btn-sm btn-outline-danger btn-excluir rounded-pill px-2" data-id="${s.id}" title="Remover da vitrine">

@@ -61,7 +61,7 @@ document.addEventListener('DOMContentLoaded', () => {
         form.reset();
         form.classList.remove('was-validated');
         if (modalTitulo) {
-          modalTitulo.innerHTML = '<i class="bi bi-shop text-primary me-2"></i>Cadastrar Serviço na Vitrine';
+          modalTitulo.innerHTML = '<i class="bi bi-shop text-success me-2"></i>Cadastrar Serviço na Vitrine';
         }
         if (btnSalvarTexto) {
           btnSalvarTexto.innerText = 'Salvar na Vitrine';
@@ -142,7 +142,7 @@ document.addEventListener('DOMContentLoaded', () => {
         document.getElementById('descricao').value = item.descricao;
 
         if (modalTitulo) {
-          modalTitulo.innerHTML = '<i class="bi bi-pencil-square text-success me-2"></i>Editar Serviço na Vitrine';
+          modalTitulo.innerHTML = '<i class="bi bi-pencil-square text-primary me-2"></i>Editar Serviço na Vitrine';
         }
         if (btnSalvarTexto) {
           btnSalvarTexto.innerText = 'Salvar Alterações';

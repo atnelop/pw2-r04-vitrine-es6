@@ -1,10 +1,10 @@
 /* Estilos da Vitrine Comunitária de Garopaba (Roteiro 04) */
 :root {
-  --ifsc-green: #db2777;
-  --ifsc-dark-green: #be185d;
+  --ifsc-green: #059669;
+  --ifsc-dark-green: #047857;
   --garopaba-blue: #0284c7;
-  --bg-page: #f8fafc;
-  --text-dark: #0f172a;
+  --bg-page: #fafaf9;
+  --text-dark: #1c1917;
 }
 
 body {
@@ -21,11 +21,11 @@ body {
 }
 
 .hero-banner {
-  background: linear-gradient(135deg, #064e3b 0%, #065f46 50%, #be185d 100%);
+  background: linear-gradient(135deg, #431407 0%, #9a3412 50%, #ea580c 100%);
   color: #ffffff;
   padding: 3rem 0 2.5rem;
   margin-bottom: 2rem;
-  border-bottom: 3px solid #10b981;
+  border-bottom: 4px solid #fb923c;
 }
 
 .vitrine-card {
@@ -49,15 +49,15 @@ body {
 }
 
 .form-control:focus, .form-select:focus {
-  border-color: #db2777;
-  box-shadow: 0 0 0 0.25rem rgba(5, 150, 105, 0.2);
+  border-color: #fb923c;
+  box-shadow: 0 0 0 0.25rem rgba(234, 88, 12, 0.18);
 }
 
 footer {
   margin-top: auto;
   background: #ffffff;
-  border-top: 1px solid #e2e8f0;
+  border-top: 1px solid #e7e5e4;
   padding: 1.5rem 0;
-  color: #64748b;
+  color: #78716c;
   font-size: 0.85rem;
 }
